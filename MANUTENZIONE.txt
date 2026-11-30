@@ -1,0 +1,25 @@
+SCADENZE FISCALI AI
+===================
+
+A COSA SERVE
+Scadenzario fiscale per uso personale con assistente.
+I dati restano sul dispositivo (o nel proprio Google tramite Code.gs).
+GitHub Pages.
+
+COME SI APRE
+https://andreapollastrelli95.github.io/scadenze-fiscali-ai/
+
+COSA FARE OGNI TANTO
+Esporta le scadenze dall’app una volta al mese.
+
+SE NON FUNZIONA
+1. Controlla Internet e riapri l’app.
+2. Se parla di "quota": aspetta domani, non è rotta.
+3. Se parla di "chiave": creane una nuova su aistudio.google.com/apikey e inseriscila.
+4. Apri la cartella del progetto con Antigravity (o un altro assistente) e scrivi:
+   "Leggi AGENTS.md. L’app Scadenze Fiscali AI non funziona: ecco cosa vedo: ..."
+
+NON FARE MAI
+- Non inserire una carta di credito e non attivare piani a pagamento.
+- Non cancellare progetti, database o cartelle: prima sposta in "_da_eliminare".
+- Non mandare la chiave Gemini a nessuno.
